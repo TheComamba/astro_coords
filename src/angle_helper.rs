@@ -31,7 +31,7 @@ pub(crate) fn galactic_longitude_of_north_celestial_pole() -> Angle {
 }
 #[inline]
 pub(crate) fn ra_of_galactic_north() -> Angle {
-    Angle::new::<radian>(3.3658674624710652)
+    Angle::new::<radian>(3.365_867_462_471_065)
 }
 #[inline]
 pub(crate) fn dec_of_galactic_north() -> Angle {

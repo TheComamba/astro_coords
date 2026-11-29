@@ -323,7 +323,7 @@ impl ActiveRotation<Spherical> for Spherical {
     /// assert!((rotated.eq_within(&Spherical::y_direction(), Angle::new::<degree>(1e-5))));
     /// ```
     fn rotated_z(&self, angle: Angle) -> Spherical {
-        let mut rotated = self.clone();
+        let mut rotated = *self;
         rotated.longitude += angle;
         rotated
     }

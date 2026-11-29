@@ -172,7 +172,7 @@ impl CelestialBody {
             }
             CelestialBody::Earth => {
                 full_circ()
-                    * (0.7790572732640 + 1.00273781191135448 * time_since_epoch.get::<day>())
+                    * (0.7790572732640 + 1.002_737_811_911_354_6 * time_since_epoch.get::<day>())
             }
             CelestialBody::Mars => {
                 Angle::new::<degree>(176.049863)

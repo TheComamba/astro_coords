@@ -100,7 +100,7 @@ impl RightAscension {
     pub fn to_angle(&self) -> Angle {
         let hours = self.hours as f64;
         let minutes = self.minutes as f64;
-        let seconds = self.seconds as f64;
+        let seconds = self.seconds;
 
         Angle::new::<degree>((hours + minutes / 60. + seconds / 3600.) * 15.)
     }
@@ -135,7 +135,7 @@ impl Declination {
         };
         let degrees = self.degrees as f64;
         let minutes = self.arcminutes as f64;
-        let seconds = self.arcseconds as f64;
+        let seconds = self.arcseconds;
 
         sign * Angle::new::<degree>(degrees + minutes / 60. + seconds / 3600.)
     }
